@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { JsonPipe } from '@angular/common';
+import { CurrencyPipe } from '@angular/common';
 
 @Component({
   selector: 'app-root',
-  imports: [JsonPipe],
+  imports: [CurrencyPipe],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
@@ -11,6 +11,8 @@ export class App {
   protected readonly title = signal('arrays');
 
   protected output = signal<any>(null);
+
+  nauda = signal(10.3436789);
 
   arrayDemo() {
     // let numbers: number[] = [];
@@ -25,6 +27,9 @@ export class App {
     //   booleans,
     // });
   }
+
+  // let numbers = [1, 2, 3, 4, 5];
+  // numbers.reduce((acc, x) => acc + x, 0); // 15
 
   // let numbers: number[] = [];
   // let strings: string[] = [];
